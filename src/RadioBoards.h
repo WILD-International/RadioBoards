@@ -49,6 +49,9 @@
 
   #elif defined(ARDUINO_RAKWIRELESS_RAK11300)
     #define RADIO_BOARD_RAKWIRELESS_RAK11300
+
+  #elif defined(ARDUINO_heltec_wifi_lora_32_V4)
+    #define RADIO_BOARD_WIFI_LORA32_V4
   
   #else
     #error "Unable to resolve board type automatically, please select one from the supported list"
@@ -124,6 +127,9 @@
 
 #elif defined(RADIO_BOARD_WAVESHARE_RP2040_LORA)
   #include "contributed/Waveshare/RP2040_LoRa.h"
+
+#elif defined(RADIO_BOARD_WIFI_LORA32_V4)
+  #include "contributed/Heltec/WiFi_LoRa32_v4.h"
 
 #else
   #error "Unsupported or unknown radio board!"
